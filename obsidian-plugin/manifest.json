@@ -1,0 +1,11 @@
+{
+  "id": "personal-journaling-insights",
+  "name": "Personal Journaling - Insights Widget",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Sidebar widget for journal insights, related entries, and semantic search",
+  "author": "Personal Journaling System",
+  "authorUrl": "https://github.com/sriram/personal-journaling",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}

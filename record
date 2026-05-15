@@ -1,0 +1,4 @@
+#!/bin/bash
+# Simple meeting recorder wrapper
+cd "$(dirname "$0")"
+python3 record_meeting.py "$@"

@@ -1,0 +1,96 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+*.egg-info/
+
+# Credentials and Tokens (NEVER commit these!)
+credentials.json
+token.json
+*.key
+*.pem
+.env
+.env.local
+.env.*.local
+
+# User Config (local setup)
+config/local.json
+config/*.local.json
+
+# Obsidian Vault (private journal data)
+obsidian-vault/
+Obsidian Vaults/
+*.md.bak
+
+# Transcripts and Audio (private)
+transcripts/
+*.m4a
+*.mp3
+*.wav
+*.ogg
+voice_notes/
+
+# Logs and Caches
+logs/
+*.log
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database and Data
+*.db
+*.sqlite
+*.sqlite3
+data/
+backups/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Package managers
+package-lock.json
+yarn.lock
+
+# Sensitive files
+.apikeys
+.secrets
+private/
+sensitive/
+
+# Google Drive Sync logs
+sync.log
+conflict_log.json
+
+# Scheduler logs
+scheduler.log
+scheduler.pid
+
+# Monitor logs
+file_monitor.log
+file_monitor.pid

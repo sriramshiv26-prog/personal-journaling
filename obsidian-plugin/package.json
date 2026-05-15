@@ -1,0 +1,26 @@
+{
+  "name": "personal-journaling-insights",
+  "version": "1.0.0",
+  "description": "Obsidian plugin for personal journal insights",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild src/main.ts --bundle --external:obsidian --external:@codemirror/autocomplete --outfile=main.js --watch",
+    "esbuild": "esbuild src/main.ts --bundle --external:obsidian --external:@codemirror/autocomplete --outfile=main.js",
+    "build": "npm run esbuild",
+    "copy-manifest": "cp manifest.json esbuild.config.mjs styles.css ../../obsidian-plugin 2>/dev/null || true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "16.11.6",
+    "@typescript-eslint/eslint-plugin": "5.2.0",
+    "@typescript-eslint/parser": "5.2.0",
+    "builtin-modules": "3.2.0",
+    "esbuild": "0.13.12",
+    "obsidian": "latest",
+    "tslib": "2.4.0",
+    "typescript": "4.7.4"
+  },
+  "dependencies": {}
+}
